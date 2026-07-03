@@ -1,0 +1,28 @@
+.square {
+  background-color: white;
+  border: 1px solid black;
+  box-sizing: border-box;
+}
+
+.square:hover {
+  background-color: rgb(255, 159, 159);
+  animation-duration: 1s;
+}
+
+h1 {
+  color: black;
+}
+
+.gridContainer {
+  display: flex;
+  flex-wrap: wrap;
+  width: 30rem;
+  height: 30rem;
+  box-sizing: border-box;
+}
+
+/* each square: 1/gridSize of the width, always a square */
+.gridContainer .square {
+  flex: 0 0 calc(100% / var(--grid-size));
+  aspect-ratio: 1 / 1;
+}
